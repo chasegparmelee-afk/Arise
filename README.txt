@@ -1,0 +1,1 @@
+Arise - upload every file in this folder to a free static host (GitHub Pages works), open the https address in Safari, then Share > Add to Home Screen with Open as Web App on. Your data stays on the phone.
